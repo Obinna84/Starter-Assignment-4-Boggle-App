@@ -1,0 +1,25 @@
+.Found-solutions-list {
+  margin-top: 20px;
+  padding: 15px 20px;
+  max-height: 200px;
+  overflow-y: auto;
+  border-radius: 8px;
+  background-color: #f7f9fc;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.Found-solutions-list h4 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.Found-solutions-list ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.Found-solutions-list li {
+  font-size: 1rem;
+  margin-bottom: 5px;
+}

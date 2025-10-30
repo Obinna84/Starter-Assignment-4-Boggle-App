@@ -1,0 +1,32 @@
+.Board-div {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.Board-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+
+.Tile {
+  width: 60px;
+  height: 60px;
+  margin: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.Tile:hover {
+  background-color: #d1e7ff;
+  transform: scale(1.1);
+}

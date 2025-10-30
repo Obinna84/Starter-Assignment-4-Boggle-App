@@ -1,0 +1,96 @@
+/* App.css */
+
+.App {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Logo */
+.logo {
+  margin: 20px 0;
+}
+
+/* Toggle game state section */
+.Toggle-game-state {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Grid size selector */
+.Input-select-size {
+  display: inline-block;
+}
+
+/* Board container */
+.Board-div {
+  margin: 30px auto;
+  display: inline-block;
+}
+
+/* Individual tile */
+.Tile {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.Tile:hover {
+  transform: scale(1.1);
+}
+
+/* Paper (tile background) */
+.MuiPaper-root {
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+/* Summary section */
+.Summary {
+  margin-top: 30px;
+  text-align: left;
+  display: inline-block;
+}
+
+.Summary h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+/* Found solutions list */
+.Found-solutions-list {
+  margin-top: 20px;
+  text-align: left;
+  display: inline-block;
+}
+
+.Found-solutions-list h4 {
+  margin-bottom: 5px;
+}
+
+/* List styling */
+ul {
+  padding-left: 20px;
+  text-align: left;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* Buttons */
+.MuiButton-root {
+  font-weight: bold;
+  padding: 8px 16px;
+}

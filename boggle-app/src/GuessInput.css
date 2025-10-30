@@ -1,0 +1,15 @@
+.Guess-input {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px auto;
+}
+
+.Guess-input div:first-child {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.MuiTextField-root {
+  width: 200px;
+}

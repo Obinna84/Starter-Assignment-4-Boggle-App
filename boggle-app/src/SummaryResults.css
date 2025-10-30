@@ -1,0 +1,16 @@
+.Found-solutions-list {
+  margin-top: 20px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  background-color: #f1f3f5;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.Found-solutions-list h2 {
+  margin-bottom: 10px;
+}
+
+.Found-solutions-list li {
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
